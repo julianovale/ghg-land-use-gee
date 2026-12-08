@@ -10,12 +10,6 @@ Repositório dedicado a estudos, experimentos computacionais e análises espacia
 * Dinâmica de uso e cobertura da terra (LULC) e mudanças de uso do solo.
 * Séries temporais de sensores ópticos e índices espectrais aplicados a inventários ambientais e monitoramento digital (dMRV).
 
-## Estrutura do Repositório
-
-* `notebooks/` — Cadernos Jupyter/Colab com os estudos completos, análises e visualizações interativas.
-* `scripts/` — Rotinas e funções auxiliares reutilizáveis em Python.
-* `outputs/` — Figuras de apoio, tabelas resumidas e resultados leves.
-
 ## Índice de Notebooks
 
 | Notebook | Tema Principal | Área / Recorte |
